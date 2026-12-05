@@ -21,8 +21,8 @@
 ```mermaid
 flowchart LR
   GFS[(NOAA GFS<br/>바람 자료)] --> PHONE[폰에서 계산<br/>서버 없음]
-  PHONE -->|72시간 뒤로| IN[들이마신 공기는<br/>어느 도시 쪽에서]
-  PHONE -->|72시간 앞으로| OUT[내쉰 숨은<br/>어느 도시 쪽으로]
+  PHONE -->|72시간 뒤로| IN[들이마신 공기는<br/>어느 도시<br/>쪽에서 왔나]
+  PHONE -->|72시간 앞으로| OUT[내쉰 숨은<br/>어느 도시<br/>쪽으로 가나]
 ```
 
 - 서버도 개발자 키도 없어요. 폰이 공개 바람 자료를 받아 궤적을 직접 계산해요.
@@ -45,13 +45,13 @@ flowchart LR
   end
 
   subgraph BOTS [봇]
-    S[stockbot<br/>평일 네 번 시황, 주말 정리]
-    GB[gembot<br/>저커버리지 종목 발굴]
-    H[hotnews<br/>매크로 뉴스 급등 감지]
-    R[stockbot-requests<br/>댓글로 신청한 종목 분석]
+    S[stockbot<br/>평일 네 번 시황<br/>주말 정리]
+    GB[gembot<br/>저커버리지<br/>종목 발굴]
+    H[hotnews<br/>매크로 뉴스<br/>급등 감지]
+    R[stockbot-requests<br/>댓글로 신청한<br/>종목 분석]
   end
 
-  POL[발행 직전<br/>Claude로 한 번 다듬기]
+  POL[발행 직전<br/>Claude로<br/>한 번 다듬기]
 
   K --> S
   K --> GB
