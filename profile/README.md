@@ -96,7 +96,7 @@ flowchart LR
 ```mermaid
 flowchart LR
   HOME[내 구역 안<br/>내 자산이 잠김] -->|나간다| OUT[구역 밖<br/>내 자산이 열림]
-  OUT -->|훔친다| CARRY[남의 자산을<br/>들고 달림]
+  OUT -->|훔친다| CARRY[남의 자산을<br/>들고 오는 중]
   CARRY -->|돌아오면 내 것| HOME
 ```
 
